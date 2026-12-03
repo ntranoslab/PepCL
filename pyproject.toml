@@ -30,7 +30,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "mhcprime @ git+https://github.com/ntranoslab/MHCPrime.git",
+    "mhcprime @ git+https://github.com/ntranoslab/MHCPrime.git@v0.1.1",
     "numpy>=1.23,<2.0",
     "pandas>=2.0,<2.2.3",
     "torch>=2.0,<2.7",
